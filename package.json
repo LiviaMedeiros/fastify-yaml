@@ -1,0 +1,49 @@
+{
+  "name": "fastify-yaml",
+  "version": "0.1.0",
+  "description": "YAML request parsing and response serialization for Fastify, backed by node:formats/yaml",
+  "type": "module",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LiviaMedeiros/fastify-yaml.git"
+  },
+  "author": {
+    "name": "LiviaMedeiros",
+    "email": "livia@cirno.name",
+    "url": "https://github.com/LiviaMedeiros"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=27.0.0"
+  },
+  "peerDependencies": {
+    "fastify": "^6.0.0"
+  },
+  "dependencies": {
+    "fastify-plugin": "^6.0.1"
+  },
+  "devDependencies": {
+    "fastify": "^6.0.0"
+  },
+  "keywords": [
+    "fastify",
+    "fastify-plugin",
+    "yaml",
+    "content-type",
+    "serializer",
+    "content-negotiation"
+  ],
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/LiviaMedeiros/fastify-yaml/issues"
+  },
+  "homepage": "https://github.com/LiviaMedeiros/fastify-yaml#readme",
+  "sideEffects": false
+}
